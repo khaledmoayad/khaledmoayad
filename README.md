@@ -15,8 +15,7 @@
 
 <br>
 
-Software Engineer at **ArwaSoftware**, with 4+ years building production Go backends, distributed data and API systems, and full-stack TypeScript/AI products.
-Studying B.Sc. Computer Engineering at **King Salman International University (KSIU)**.
+Software Engineer with 4+ years building production Go backends, distributed API systems, and full-stack TypeScript/AI products. Previously built the SH2 SaaS platform at **ArwaSoftware**; currently studying B.Sc. Computer Engineering at **King Salman International University (KSIU)**.
 
 ## Selected Work
 
